@@ -47,7 +47,7 @@ importers:
         version: 8.75.0(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       '@vitejs/plugin-react':
         specifier: 6.3.1
-        version: 6.3.1(vite@8.4.2(@types/node@26.6.12))
+        version: 6.3.1(vite@8.4.3(@types/node@26.6.12))
       autoprefixer:
         specifier: 10.7.1
         version: 10.7.1(postcss@8.5.35)
@@ -79,14 +79,14 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
       vite:
-        specifier: 8.4.2
-        version: 8.4.2(@types/node@26.6.12)
+        specifier: 8.4.3
+        version: 8.4.3(@types/node@26.6.12)
       vite-plugin-logseq:
         specifier: 1.1.2
         version: 1.1.2
       vitest:
         specifier: 4.1.12
-        version: 4.1.12(@types/node@26.6.12)(jsdom@29.1.1)(vite@8.4.2(@types/node@26.6.12))
+        version: 4.1.12(@types/node@26.6.12)(jsdom@29.1.1)(vite@8.4.3(@types/node@26.6.12))
 
 packages:
 
@@ -2751,8 +2751,8 @@ packages:
   vite-plugin-logseq@1.1.2:
     resolution: {integrity: sha512-l5YvoH3K25Zx9eqgoJFug7NfVqSPwq7/FcYYhN1TkdG8ZOiD+c+TAwdCS2dJbGgvx8GmSpbgwSZWgslB+wH53g==}
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -3593,10 +3593,10 @@ snapshots:
       '@typescript-eslint/types': 8.75.0
       eslint-visitor-keys: 5.0.1
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.2(@types/node@26.6.12))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@26.6.12))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.2(@types/node@26.6.12)
+      vite: 8.4.3(@types/node@26.6.12)
 
   '@vitest/expect@4.1.12':
     dependencies:
@@ -3607,13 +3607,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.1
 
-  '@vitest/mocker@4.1.12(vite@8.4.2(@types/node@26.6.12))':
+  '@vitest/mocker@4.1.12(vite@8.4.3(@types/node@26.6.12))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)
+      vite: 8.4.3(@types/node@26.6.12)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -5824,7 +5824,7 @@ snapshots:
     dependencies:
       magic-string: 0.26.7
 
-  vite@8.4.2(@types/node@26.6.12):
+  vite@8.4.3(@types/node@26.6.12):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -5836,10 +5836,10 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@4.1.12(@types/node@26.6.12)(jsdom@29.1.1)(vite@8.4.2(@types/node@26.6.12)):
+  vitest@4.1.12(@types/node@26.6.12)(jsdom@29.1.1)(vite@8.4.3(@types/node@26.6.12)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@8.4.2(@types/node@26.6.12))
+      '@vitest/mocker': 4.1.12(vite@8.4.3(@types/node@26.6.12))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -5856,7 +5856,7 @@ snapshots:
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.1
-      vite: 8.4.2(@types/node@26.6.12)
+      vite: 8.4.3(@types/node@26.6.12)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.12
