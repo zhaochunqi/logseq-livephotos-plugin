@@ -52,8 +52,8 @@ importers:
         specifier: 10.7.1
         version: 10.7.1(postcss@8.5.35)
       conventional-changelog-conventionalcommits:
-        specifier: 10.4.2
-        version: 10.4.2
+        specifier: 10.4.3
+        version: 10.4.3
       eslint:
         specifier: 10.17.0
         version: 10.17.0(supports-color@7.2.0)
@@ -943,8 +943,8 @@ packages:
     resolution: {integrity: sha512-6gfI3otXK5Ph5DfCOI1dblr+kN3FAm5a97hYoQkqNZxOaYa5WKfXH+AnpsmS+iUH2mgVC2Cg2Qw9m5OKcmNrIg==}
     engines: {node: '>=18'}
 
-  conventional-changelog-conventionalcommits@10.4.2:
-    resolution: {integrity: sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==}
+  conventional-changelog-conventionalcommits@10.4.3:
+    resolution: {integrity: sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==}
     engines: {node: '>=22'}
 
   conventional-changelog-writer@8.4.0:
@@ -3920,7 +3920,7 @@ snapshots:
     dependencies:
       compare-func: 2.0.0
 
-  conventional-changelog-conventionalcommits@10.4.2:
+  conventional-changelog-conventionalcommits@10.4.3:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
